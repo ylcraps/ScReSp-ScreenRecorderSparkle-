@@ -27,7 +27,7 @@ jobs:
       - name: Install Android SDK packages
         run: sdkmanager "platforms;android-35" "build-tools;35.0.0"
       - name: Inspect AndroidX resource
-        run: rg -n -C 2 "resolution_fallback" "$HOME/.gradle/caches/8.9/transforms" --glob values.xml || true
+        run: grep -R -n -C 2 --include=values.xml "resolution_fallback" "$HOME/.gradle/caches/8.9/transforms" || true
       - name: Build debug APK
         run: gradle assembleDebug --no-daemon
       - name: Upload APK
