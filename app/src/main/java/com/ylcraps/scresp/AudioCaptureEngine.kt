@@ -77,7 +77,7 @@ class AudioCaptureEngine(private val context: Context) {
     private var outputThread: Thread? = null
     private val running = AtomicBoolean(false)
 
-    fun prepareAndStart(projection: MediaProjection?, mode: String, coordinator: MuxerCoordinator) {
+    internal fun prepareAndStart(projection: MediaProjection?, mode: String, coordinator: MuxerCoordinator) {
         require(mode in setOf("system", "mic", "both")) { "Audio mode must be system, mic, or both" }
         muxerCoordinator = coordinator
         if (mode == "system" || mode == "both") {
