@@ -59,7 +59,7 @@
     <string name="video_saved">Saved: %1$s</string>
     <string name="permission_required">Screen capture permission is required.</string>
     <string name="audio_permission_required">Microphone permission is required for microphone audio.</string>
-    <string name="resolution_fallback">Requested size is unsupported; using the encoder's maximum supported size.</string>
+    <string name="resolution_fallback">Requested size is unsupported; using the encoder\'s maximum supported size.</string>
     <string name="log_header">ScReSp diagnostic log</string>
     <string name="log_recording_started">Recording started at %1$s</string>
     <string name="log_recording_stopped">Recording stopped at %1$s</string>
