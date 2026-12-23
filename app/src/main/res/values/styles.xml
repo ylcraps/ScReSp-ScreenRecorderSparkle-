@@ -1,0 +1,10 @@
+<resources>
+    <style name="Theme.ScReSp" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="colorAccent">#9B7CFF</item>
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:statusBarColor">#EEF2FF</item>
+        <item name="android:navigationBarColor">#EEF2FF</item>
+        <item name="android:windowActionModeOverlay">true</item>
+    </style>
+</resources>
